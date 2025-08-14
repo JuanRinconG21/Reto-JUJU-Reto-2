@@ -129,9 +129,9 @@ Si se presentan fallas de conexion rechazada por parte de SQL SERVER realizar lo
 1. Habilitar TCP/IP
 
 - Abre SQL Server Configuration Manager
-- Busca SQL Server Network Configuration → Protocols for SQLEXPRESS.
+- Busca SQL Server Network Configuration y luego Protocols for SQLEXPRESS.
   - En el panel derecho busca TCP/IP.
-  - Haz clic derecho → Enable.
+  - Haz clic derecho en Enable.
 
 2. Configurar el puerto 1433
 
